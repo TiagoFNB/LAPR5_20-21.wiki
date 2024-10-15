@@ -23,7 +23,7 @@ The Data Administrator starts the file upload. The system requests the necessary
 
 ## SSD
 
-![SSD_US001.svg](docs/UserStories/US0001/SSD_US001.svg)
+![SSD_US001.svg](SSD_US001.svg)
 
 ## Complete Format
 
