@@ -34,4 +34,4 @@
 
 Some more details:
 
-![N3.1-VI-MDR-alt2](../../SAD/diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
+![N3.1-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
