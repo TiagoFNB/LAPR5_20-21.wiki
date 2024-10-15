@@ -70,30 +70,30 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 
 ### Vista de Processos
 #### SSD US1
-![N1-VP-US1](../docs/UserStories/US0001/SSD_US001.svg)
+![N1-VP-US1](wiki/docs/UserStories/US0001/SSD_US001.svg)
 
 #### SSD US5102
-![N1-VP-US5107](../docs/UserStories/US5107/SSD_US5107.svg)
+![N1-VP-US5107](wiki/docs/UserStories/US5107/SSD_US5107.svg)
 
 
 
 #### SSD US4107
-![N1-VP-US4107](../docs/UserStories/US4107/LoginUser/LoginUserSSD.svg)
+![N1-VP-US4107](wiki/docs/UserStories/US4107/LoginUser/LoginUserSSD.svg)
 
 
 
 ## Nível 2
 ### Vista Lógica
 
-![N2-VI](../logical-level2.svg)
+![N2-VI](wiki/logical-level2.svg)
 
 
 ### Vista de Implementação
-![N1-VP-US1](../implementacao-level2.svg)
+![N1-VP-US1](wiki/implementacao-level2.svg)
 
 ### Vista Física
 
-![N2-VL](../physical-level2.svg)
+![N2-VL](wiki/physical-level2.svg)
 
 De facto, deve-se ter em consideração os requisitos não funcionais ["Physical Contraints"](Background.md#Physical_Constraints).
 
@@ -103,14 +103,14 @@ Alternativa baseada numa arquitetura por camadas sobrepostas:
 ![N3-VL-MDR-alt1](diagramas/nivel3/MDR/N3-VL-MDR-alt1.png)
 
 Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
-![N3-VL-MDR-alt2](../Systems-docs/MDR/logical-level3.svg)
+![N3-VL-MDR-alt2](wiki/Systems-docs/MDR/logical-level3.svg)
 
 A alternativa Onion foi a adotada.
 
 ### Vista de Processos
 
 #### SD US01
-![N1-VP-US1](../docs/UserStories/US0001/SD_US001.svg)
+![N1-VP-US1](wiki/docs/UserStories/US0001/SD_US001.svg)
 
 
 
@@ -126,27 +126,27 @@ Alguns detalhes mais (se existissem mais do que 4 níveis, podia ser considerado
 
 ## Nível 3 (UI)
 ### Vista Lógica
-![N3-VL-MDR-alt2](../Systems-docs/SPA/logical-level3.svg)
+![N3-VL-MDR-alt2](wiki/Systems-docs/SPA/logical-level3.svg)
 
 
 ### Vista de Processos
-![N1-VP-US5107](../docs/UserStories/US5107/SD_US5107.svg)
+![N1-VP-US5107](wiki/docs/UserStories/US5107/SD_US5107.svg)
 
 ### Vista de Implementação
-![N3-VL-MDR-alt2](../Systems-docs/SPA/Impl-level3.svg)
+![N3-VL-MDR-alt2](wiki/Systems-docs/SPA/Impl-level3.svg)
 
 
 
 
 ## Nível 3 (MDV)
 ### Vista Lógica
-![N3-VL-MDV](../Systems-docs/MDV/logical-level3.svg)
+![N3-VL-MDV](wiki/Systems-docs/MDV/logical-level3.svg)
 
 
 ### Vista de Processos
 
 #### SD US4107
-![N1-VP-US4107](../docs/UserStories/US4107/LoginUser/LoginUserSD.svg)
+![N1-VP-US4107](wiki/docs/UserStories/US4107/LoginUser/LoginUserSD.svg)
 
 ### Vista de Implementação
 ![N3-VI-MDR-alt2](diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
@@ -161,8 +161,8 @@ Alguns detalhes mais (se existissem mais do que 4 níveis, podia ser considerado
 
 ## API ##
 
-![GTS.svg](../Systems-docs/Planning/GeradorTodasSol.svg)
+![GTS.svg](wiki/Systems-docs/Planning/GeradorTodasSol.svg)
 
-![A*.svg](../Systems-docs/Planning/A_.svg)
+![A*.svg](wiki/Systems-docs/Planning/A_.svg)
 
-![BFS.svg](../Systems-docs/Planning/BestFirstRest.svg)
+![BFS.svg](wiki/Systems-docs/Planning/BestFirstRest.svg)
