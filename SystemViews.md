@@ -41,16 +41,16 @@
 
 ### MDR ###
 
-* [MDR](./Systems-docs/MDR/Home.md)
+* [MDR](./Systems-docs/MDR/MDR.md)
 
 ### MDV ###
 
-* [MDV](./Systems-docs/MDV/Home.md)
+* [MDV](./Systems-docs/MDV/MDV.md)
 
 ### Planning ###
 
-* [Planning](./Systems-docs/Planning/Home.md)
+* [Planning](./Systems-docs/Planning/Planning.md)
 
 ### SPA ###
 
-* [SPA](./Systems-docs/SPA/Home.md)
+* [SPA](./Systems-docs/SPA/SPA.md)
