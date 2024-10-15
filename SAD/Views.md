@@ -66,7 +66,7 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 ## Nível 1
 ### Vista Lógica
 
-![N1-VL](../logical-level1.svg)
+![N1-VL](wiki/logical-level1.svg)
 
 ### Vista de Processos
 #### SSD US1
