@@ -112,7 +112,7 @@ Os atributos de qualidade são categorizados e sistematizados segundo o modelo [
 ![Visão geral do sistema definido no enunciado/caderno de encargos](SAD/diagramas/visaogeralsistema_enunciado.png)
 
 
-<img src="diagramas/visaogeralsistema_enunciado.png" width="75%">
+
 
 De um modo geral, as principais funcionalidades de cada módulo são as seguintes:
 
