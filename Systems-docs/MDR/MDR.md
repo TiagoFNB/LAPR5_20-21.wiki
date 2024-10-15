@@ -12,24 +12,24 @@
 
 Alternative based on an architecture of superimposed layered 
 
-![N3-VL-MDR-alt1](wiki/SAD/diagramas/nivel3/MDR/N3-VL-MDR-alt1.png)
+![N3-VL-MDR-alt1](SAD/diagramas/nivel3/MDR/N3-VL-MDR-alt1.png)
 
 Alternative based on an architecture of concentric layered (Onion):
 
-![N3-VL-MDR-alt2](../Systems-docs/MDR/logical-level3.svg)
+![N3-VL-MDR-alt2](Systems-docs/MDR/logical-level3.svg)
 
 Onion alternative was adopted.
 
 ### Process View
 
 #### SD US01
-![N1-VP-US1](wiki/docs/UserStories/US0001/SD_US001.svg)
+![N1-VP-US1](docs/UserStories/US0001/SD_US001.svg)
 
 
 
 ### Vista de Implementação
-![N3-VI-MDR-alt2](wiki/SAD/diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
+![N3-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
 
 Alguns detalhes mais (se existissem mais do que 4 níveis, podia ser considerado nível 4):
 
-![N3.1-VI-MDR-alt2](../../SAD/diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
+![N3.1-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
