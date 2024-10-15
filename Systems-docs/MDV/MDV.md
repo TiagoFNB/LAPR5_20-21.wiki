@@ -21,7 +21,7 @@
 
 ## Logical View ##
 
-![logical-level3.svg](logical-level3.svg)
+![logical-level3.svg](Systems-docs/MDV/logical-level3.svg)
 
 
 ### Process View
