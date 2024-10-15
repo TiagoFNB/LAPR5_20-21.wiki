@@ -27,10 +27,10 @@
 ### Process View
 
 #### SD US4107
-![N1-VP-US4107](../../docs/UserStories/US4107/LoginUser/LoginUserSD.svg)
+![N1-VP-US4107](docs/UserStories/US4107/LoginUser/LoginUserSD.svg)
 
 ### Implementation View
-![N3-VI-MDV](../../SAD/diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
+![N3-VI-MDV](SAD/diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
 
 Some more details:
 
