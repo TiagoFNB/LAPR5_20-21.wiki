@@ -42,7 +42,7 @@
 ###  Introduction
 Será adotada a combinação de dois modelos de representação arquitetural: C4 e 4+1.
 
-O Modelo de Vistas 4+1 [[Krutchen-1995]](References.md#Kruchten-1995) propõe a descrição do sistema através de vistas complementares permitindo assim analisar separadamente os requisitos dos vários stakeholders do software, tais como utilizadores, administradores de sistemas, project managers, arquitetos e programadores. As vistas são deste modo definidas da seguinte forma:
+O Modelo de Vistas 4+1 [[Krutchen-1995]](References#Kruchten-1995) propõe a descrição do sistema através de vistas complementares permitindo assim analisar separadamente os requisitos dos vários stakeholders do software, tais como utilizadores, administradores de sistemas, project managers, arquitetos e programadores. As vistas são deste modo definidas da seguinte forma:
 
 - Vista lógica: relativa aos aspetos do software visando responder aos desafios do negócio;
 - Vista de processos: relativa ao fluxo de processos ou interações no sistema;
@@ -61,7 +61,7 @@ Os níveis encontram-se definidos da seguinte forma:
 
 Pode-se dizer que estes dois modelos se expandem ao longo de eixos distintos, sendo que o Modelo C4 apresenta o sistema com diferentes níveis de detalhe e o Modelo de Vista 4+1 apresenta o sistema de diferentes perspetivas. Ao combinar os dois modelos torna-se possível representar o sistema de diversas perspetivas, cada uma com vários níveis de detalhe.
 
-Para modelar/representar visualmente, tanto o que foi implementado como as ideias e alternativas consideradas, recorre-se à Unified Modeling Language (UML) [[UML-2020]](References.md#UML-2020) [[UMLDiagrams-2020]](References.md#UMLDiagrams-2020).
+Para modelar/representar visualmente, tanto o que foi implementado como as ideias e alternativas consideradas, recorre-se à Unified Modeling Language (UML) [[UML-2020]](References#UML-2020) [[UMLDiagrams-2020]](References#UMLDiagrams-2020).
 
 ## Nível 1
 ### Vista Lógica
@@ -100,7 +100,7 @@ De facto, deve-se ter em consideração os requisitos não funcionais ["Physical
 ## Nível 3 (MDR)
 ### Vista Lógica
 Alternativa baseada numa arquitetura por camadas sobrepostas:
-![N3-VL-MDR-alt1](diagramas/nivel3/MDR/N3-VL-MDR-alt1.png)
+![N3-VL-MDR-alt1](SAD/diagramas/nivel3/MDR/N3-VL-MDR-alt1.png)
 
 Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
 ![N3-VL-MDR-alt2](Systems-docs/MDR/logical-level3.svg)
@@ -116,11 +116,11 @@ A alternativa Onion foi a adotada.
 
 
 ### Vista de Implementação
-![N3-VI-MDR-alt2](diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
+![N3-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
 
 Alguns detalhes mais (se existissem mais do que 4 níveis, podia ser considerado nível 4):
 
-![N3.1-VI-MDR-alt2](diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
+![N3.1-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
 
 
 
@@ -149,11 +149,11 @@ Alguns detalhes mais (se existissem mais do que 4 níveis, podia ser considerado
 ![N1-VP-US4107](docs/UserStories/US4107/LoginUser/LoginUserSD.svg)
 
 ### Vista de Implementação
-![N3-VI-MDR-alt2](diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
+![N3-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
 
 Alguns detalhes mais (se existissem mais do que 4 níveis, podia ser considerado nível 4):
 
-![N3.1-VI-MDR-alt2](diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
+![N3.1-VI-MDR-alt2](SAD/diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
 
 
 
