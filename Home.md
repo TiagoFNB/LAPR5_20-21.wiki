@@ -1,6 +1,6 @@
 Welcome to the LAPR5_20-21 wiki!
 
-* [Glossary](SAD/Glossary&Acronyms)
+* [Glossary](Glossary&Acronyms)
 * [Views](./SystemViews)
-* [User Stories](docs/UserStories)
+* [User Stories](UserStories)
 * [Software Architecture Document](SAD)
