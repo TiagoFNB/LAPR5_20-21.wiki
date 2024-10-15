@@ -2,7 +2,7 @@
 
 | US Nr. | User Story Name |
 |--------------|------------------------------|
-| **[0001](./US0001/US0001_FileUpload.md)**  | As a data administrator I want to be able to load data from a file uploaded. |
+| **[0001](US0001_FileUpload)**  | As a data administrator I want to be able to load data from a file uploaded. |
 | **[0002](./US0002/US0002_Create_Node.md)**  | As a data administrator I want to create a new Node. |
 | **[0003](./US0003/US0003_Create_Line.md)**  | As a data administrator I want to create a new Line. |
 | **[0004](./US0004/US004_Create_Path.md)**  | As a data administrator I want to define a new path. |
