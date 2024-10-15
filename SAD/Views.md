@@ -72,8 +72,8 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD US1
 ![N1-VP-US1](docs/UserStories/US0001/SSD_US001.svg)
 
-#### SSD US5102
-![N1-VP-US5102](docs/UserStories/US5102/SSD_US5102.svg)
+#### SSD US5107
+![N1-VP-US5107](docs/UserStories/US5107/SSD_US5107.svg)
 
 
 
