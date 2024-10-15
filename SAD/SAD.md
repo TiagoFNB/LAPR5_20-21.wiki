@@ -4,10 +4,10 @@ Esta wiki é o Software Architecture Document (SAD)/Documento de Arquitetura de 
 
 Este DAS é constituído por:
 
-- [Documentation Roadmap and Overview](RoadmapOverview.md)
-- [Architecture Background](Background.md)
-- [Views](Views.md)
-- [Referenced Materials](References.md)
-- [Glossary and Acronyms](Glossary&Acronyms.md)
+- [Documentation Roadmap and Overview](RoadmapOverview)
+- [Architecture Background](Background)
+- [Views](Views)
+- [Referenced Materials](References)
+- [Glossary and Acronyms](Glossary&Acronyms)
 
 NB: Este DAS é baseado em [Software+Architecture+Documentation+Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)
