@@ -109,7 +109,7 @@ Os atributos de qualidade são categorizados e sistematizados segundo o modelo [
 ##### Design constraints
 1. O sistema deve ser composto por uma aplicação web do tipo Single Page Application (SPA) que permite aos utilizadores autorizados acederem aos diferentes módulos da aplicação, bem como por um conjunto de serviços que implementem as componentes de regras de negócio necessárias para o funcionamento da aplicação web.
 
-![Visão geral do sistema definido no enunciado/caderno de encargos](diagramas/visaogeralsistema_enunciado.png)
+![Visão geral do sistema definido no enunciado/caderno de encargos](SAD/diagramas/visaogeralsistema_enunciado.png)
 
 
 <img src="diagramas/visaogeralsistema_enunciado.png" width="75%">
