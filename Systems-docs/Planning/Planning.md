@@ -13,8 +13,8 @@
 ## API ##
 
 
-![GTS.svg](GeradorTodasSol.svg)
+![GTS.svg](Systems-docs/Planning/GeradorTodasSol.svg)
 
-![A*.svg](A_.svg)
+![A*.svg](Systems-docs/Planning/A_.svg)
 
-![BFS.svg](BestFirstRest.svg)
+![BFS.svg](Systems-docs/Planning/BestFirstRest.svg)
