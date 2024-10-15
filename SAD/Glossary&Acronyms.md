@@ -1,5 +1,3 @@
-# Glossary and Acronyms
-
 
 ## Glossary
 
