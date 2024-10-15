@@ -37,9 +37,9 @@
 		- [Vista de Implementação](#vista-de-implementação-4)
 		- [Vista Física](#vista-física-4)
 
-# Views
+###  Views
 
-## Introduction
+###  Introduction
 Será adotada a combinação de dois modelos de representação arquitetural: C4 e 4+1.
 
 O Modelo de Vistas 4+1 [[Krutchen-1995]](References.md#Kruchten-1995) propõe a descrição do sistema através de vistas complementares permitindo assim analisar separadamente os requisitos dos vários stakeholders do software, tais como utilizadores, administradores de sistemas, project managers, arquitetos e programadores. As vistas são deste modo definidas da seguinte forma:
